@@ -24,7 +24,7 @@ Pour un autre format, il suffit d'adapter les fonctions `lire_tsv` et `lire_txt`
 Réglages possibles : `EXTENSION` (.tsv ou .txt), `COLONNE` (forme ou lemme), `GARDER_ENQ` (compter ou non l'enquêteur ou l'enquêtrice), `MOTS_A_IGNORER`, `MOTS_VIDES`.
 
 ## Contexte
-Script créé pour le projet d'anonymisation du laboratoire CRIT (Université de Besançon), sur le corpus d'entretiens CEM. Les fichiers spécifiques servent de point de départ à la classification des fichiers selon leur niveau d'identifiabilité.
+Script créé pour le projet d'anonymisation du laboratoire CRIT (Université de Besançon), sur le corpus d'entretiens CEM. Les fichiers lexique (`_lexique_`) servent à la classification des fichiers selon leur niveau d'identifiabilité (critère des thèmes sensibles).
 
 ## Confidentialité
 Les corpus de transcriptions et les CSV de sortie peuvent contenir des données personnelles. Ils restent en local et ne sont jamais mis sur ce dépôt (voir `.gitignore`).
