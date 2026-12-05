@@ -29,4 +29,4 @@ Script créé pour le projet d'anonymisation du laboratoire CRIT (Université de
 ## Confidentialité
 Les corpus de transcriptions et les CSV de sortie peuvent contenir des données personnelles. Ils restent en local et ne sont jamais mis sur ce dépôt (voir `.gitignore`).
 
-Auteure : Melissa Mencle (M2 ATL, Université d'Orléans)
+Auteure : Melissa Mencle (M2 Sciences du langage, parcours Analyse et Traitement Linguistique, Université d'Orléans)
