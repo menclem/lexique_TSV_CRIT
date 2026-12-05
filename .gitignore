@@ -1,0 +1,13 @@
+# Aucune donnée du corpus ne doit aller sur GitHub
+*.tsv
+*.txt
+*.xml
+*.csv
+*.wav
+*.WAV
+*.mp3
+*.MP3
+*.m4a
+*.rar
+*.zip
+themes/
